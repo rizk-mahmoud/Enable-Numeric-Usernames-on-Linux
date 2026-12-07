@@ -10,7 +10,9 @@ It is not allowed to have only digits username, according to https://systemd.io/
 ## Idea
 Add a middleman to intervene between the request sent to systemd and the launching of the session. This will take the numeric username, add a string prefix to it, copy its informations, and finally create a pseudo account in the /etc/passwd. When a session is launching it will first look into /etc/passwd for $prefix_numeric_username and get the right information of the $numeric_username.
 
-## Work around
-### Summariezd version:
+## Procedure:
 - Install and configure lightdm if currently you are using gdm
-- download and install the pam_numericfix.so  
+- download and compile pam_numericfix.c or download and install the pam_numericfix.so  
+- go to /etc/pam.d/:
+  - edit common-session: insert a new line= session   optional    pam_numericfix.so
+  - 
