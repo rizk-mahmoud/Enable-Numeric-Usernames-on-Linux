@@ -13,6 +13,9 @@ Add a middleman to intervene between the request sent to systemd and the launchi
 ## Procedure:
 - Install and configure lightdm if currently you are using gdm
 - download and compile pam_numericfix.c or download and install the pam_numericfix.so  
-- go to /etc/pam.d/:
-  - edit common-session: insert a new line= session   optional    pam_numericfix.so
-  - 
+- go to /etc/pam.d/ - edit systemd-user and common-session:
+  insert a new line just before pam_systemd.so, like this:
+  
+  - session   optional    pam_numericfix.so
+  - session   optional    pam_systemd.so
+ 
