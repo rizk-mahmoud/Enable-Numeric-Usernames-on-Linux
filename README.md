@@ -1,6 +1,6 @@
 # Enable-Numeric-Usernames-on-Linux
 Instructions to enable numeric usernames on Linux system, tested on `Ubuntu 26.04.1 LTS`.
-### [Troubleshooting](troubleshoot) at the bottom
+### [Troubleshooting](https://github.com/rizk-mahmoud/Enable-Numeric-Usernames-on-Linux#troubleshoot) at the bottom
 ## Context
 It is not allowed to have only digits username, according to [systemd user_names](https://systemd.io/USER_NAMES) :
 - Debian/Ubuntu based systems enforce the regular expression ^[a-z][-a-z0-9]*$, i.e. only lower case ASCII letters, digits and hyphens. As first character only lowercase ASCII letters are allowed. This regular expression is configurable by the administrator at runtime though. This rule enforces a minimum length of one character but no maximum length.
