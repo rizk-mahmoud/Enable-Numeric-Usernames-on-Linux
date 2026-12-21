@@ -1,3 +1,9 @@
+/*
+ * File: pam_numericfix.c
+ * Author: Mahmoud RIZK
+ * Date: 2026-12-21
+ * Description: middleman to intervene between the session launching and systemd verification, without patching or changing the systemd. This will take the numeric username, add a string prefix to it, copy its information, and finally create a pseudo account in the /etc/passwd.
+ */
 #define _GNU_SOURCE
 #include <ctype.h>
 #include <errno.h>
@@ -14,7 +20,7 @@
 #include <unistd.h>
 
 #define PASSWD_PATH "/etc/passwd"
-#define PREFIX "MRfixU"
+#define PREFIX "mfixur"
 
 static bool is_all_digits(const char *s) {
     if (s == NULL || *s == '\0') {
