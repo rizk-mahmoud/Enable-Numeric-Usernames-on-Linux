@@ -1,7 +1,7 @@
 # Enable-Numeric-Usernames-on-Linux
 Instructions to enable numeric usernames from LDAP on local Linux system, tested on `Ubuntu 26.04.1 LTS`.
-### [Procedure](https://github.com/rizk-mahmoud/Enable-Numeric-Usernames-on-Linux#procedure) at the bottom
-### [Troubleshooting](https://github.com/rizk-mahmoud/Enable-Numeric-Usernames-on-Linux#troubleshooting) at the bottom
+### [Procedure](https://github.com/rizk-mahmoud/Enable-Numeric-Usernames-on-Linux#procedure) 
+### [Troubleshooting](https://github.com/rizk-mahmoud/Enable-Numeric-Usernames-on-Linux#troubleshooting) 
 
 ## Context
 Some institutions need to have numeric usernames, it is still allowed on previous Linux versions (before systemd 245, see https://github.com/systemd/systemd/issues/15141), but not the latest ones.
